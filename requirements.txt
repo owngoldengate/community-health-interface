@@ -1,0 +1,8 @@
+streamlit
+supabase
+pandas
+requests
+python-dotenv
+anthropic
+plotly
+jupyter
